@@ -11,10 +11,8 @@ import org.telegram.telegrambots.meta.api.objects.Update;
 import org.telegram.telegrambots.meta.exceptions.TelegramApiException;
 import ru.etu.schedulebot.command.CommandDispatcher;
 
-/**
- * Адаптер Telegram: принимает входящие сообщения, передаёт текст диспетчеру команд
- * и отправляет полученный ответ обратно в тот же чат.
- */
+
+//Адаптер Telegram: принимает входящие сообщения, передаёт текст диспетчеру команд
 @Component
 public class ScheduleTelegramBot extends TelegramLongPollingBot {
 

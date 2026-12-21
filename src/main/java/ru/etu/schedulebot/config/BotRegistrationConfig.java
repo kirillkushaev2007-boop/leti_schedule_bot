@@ -9,9 +9,7 @@ import ru.etu.schedulebot.telegram.ScheduleTelegramBot;
 
 import java.time.Clock;
 
-/**
- * Конфигурация инфраструктуры: регистрация бота в Telegram и системные часы.
- */
+//  регистрация бота в Telegram и системные часы.
 @Configuration
 public class BotRegistrationConfig {
 

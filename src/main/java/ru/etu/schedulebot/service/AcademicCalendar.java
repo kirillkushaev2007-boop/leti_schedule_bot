@@ -7,10 +7,9 @@ import java.time.Clock;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
-/**
- * Календарные вычисления бота: чётность недели, индекс дня в формате API и текущее время.
- * Воскресенье, как и раньше, отображается на индекс 0 (понедельник).
- */
+
+//Календарные вычисления
+
 @Component
 public class AcademicCalendar {
 

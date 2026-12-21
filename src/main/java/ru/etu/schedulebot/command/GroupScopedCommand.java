@@ -6,10 +6,7 @@ import ru.etu.schedulebot.view.ReplyTemplates;
 
 import java.util.List;
 
-/**
- * Основа для команд, которым нужен номер группы: проверяет аргумент и существование
- * группы, после чего передаёт управление {@link #respond(String)} (шаблонный метод).
- */
+
 abstract class GroupScopedCommand implements BotCommand {
 
     protected final TimetableService timetable;

@@ -3,10 +3,7 @@ package ru.etu.schedulebot.domain;
 import java.time.LocalTime;
 import java.time.format.DateTimeParseException;
 
-/**
- * Одно занятие из расписания: время начала и окончания, предмет, аудитория,
- * преподаватель и тип недели. Неизменяемый объект.
- */
+//Одно занятие из расписания
 public record ClassSession(String startTime,
                            String endTime,
                            String title,

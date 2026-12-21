@@ -16,10 +16,8 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.StreamSupport;
 
-/**
- * Источник данных о расписании: загружает общий JSON с digital.etu.ru,
- * кэширует его на минуту и превращает записи нужной группы в {@link ClassSession}.
- */
+
+//Источник данных о расписании: загружает общий JSON и кэширует его на минуту
 @Service
 public class TimetableService {
 

@@ -9,10 +9,7 @@ import java.util.Map;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-/**
- * Маршрутизатор входящих сообщений: по первому слову находит нужную {@link BotCommand}
- * и превращает любую ошибку выполнения в понятный пользователю ответ.
- */
+
 @Component
 public class CommandDispatcher {
 
